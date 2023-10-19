@@ -9,7 +9,7 @@ All root files will be stored in folders under
 
 **`FCS_Data/Delphes_3PT`**
 
-5M fast simulation Pythia8 MC, minimum PT = 3.0
+5M fast simulation Pythia8 MC, minimum PT = 3.0, HardQCD = on
 
 63G total size
 

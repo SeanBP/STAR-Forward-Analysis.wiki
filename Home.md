@@ -14,3 +14,5 @@ All root files will be stored in folders under
 63G total size
 
 Completed 10/19/23
+
+Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/Delphes`

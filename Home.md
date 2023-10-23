@@ -11,8 +11,26 @@ All root files will be stored in folders under
 
 5M fast simulation Pythia8 MC, minimum PT = 3.0, HardQCD = on
 
-63G total size
+31G total size
 
-Completed 10/19/23
+Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/Generators/FastSim_3PT`
 
-Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/Delphes`
+***
+
+**`FCS_Data/Pythia8Full_3PT_Hard`**
+
+5M fast simulation Pythia8 MC, minimum PT = 3.0, HardQCD = on
+
+48G total size
+
+Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/Generators/FullSim_3PT_Hard`
+
+***
+
+**`FCS_Data/Pythia8Full_3PT_Soft`**
+
+5M fast simulation Pythia8 MC, minimum PT = 3.0, SoftQCD = on
+
+19G total size
+
+Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/Generators/FullSim_3PT_Soft`

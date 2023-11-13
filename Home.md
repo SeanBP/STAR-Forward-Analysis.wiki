@@ -52,7 +52,7 @@ Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/G
 
 16G total size
 
-Configuration code:
+Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/Generators/Pythia6_320`
 
 ***
 

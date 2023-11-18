@@ -36,6 +36,17 @@ Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/G
 
 ***
 
+
+**`FCS_Data/Pythia8Full_3PT_18`**
+
+5M full simulation Pythia8 MC, minimum PT = 3.0, HardQCD = on
+
+47G total size
+
+Configuration code: `https://github.com/SeanBP/STAR-Forward-Analysis/tree/main/Generators/FastSim_3PT_Hard`
+
+***
+
 **`FCS_Data/Pythia8Fast_Soft`**
 
 1M fast simulation Pythia8 MC, SoftQCD:inelastic = on
